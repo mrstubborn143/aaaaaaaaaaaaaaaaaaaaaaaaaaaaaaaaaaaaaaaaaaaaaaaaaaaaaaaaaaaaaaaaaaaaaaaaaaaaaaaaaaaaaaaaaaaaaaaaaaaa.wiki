@@ -2,4 +2,4 @@
 <input/>
 <ul><li>umar</li><li>umar</li><li>umar</li></ul>
 <BR SIZE="&{alert('XSS')}">
-<BGSOUND SRC="javascript:alert('XSS');">
+<LINK REL="stylesheet" HREF="http://ha.ckers.org/xss.css">
