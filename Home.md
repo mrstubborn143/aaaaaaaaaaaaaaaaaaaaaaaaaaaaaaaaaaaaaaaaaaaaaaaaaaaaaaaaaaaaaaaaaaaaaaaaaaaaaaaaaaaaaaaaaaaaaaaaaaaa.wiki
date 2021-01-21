@@ -1,4 +1,4 @@
 Welcome to the aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa wiki!
-<p>some</p>
+<h1>some</h1>
 <p>some2</p>
 <script>alert(1)</script>
