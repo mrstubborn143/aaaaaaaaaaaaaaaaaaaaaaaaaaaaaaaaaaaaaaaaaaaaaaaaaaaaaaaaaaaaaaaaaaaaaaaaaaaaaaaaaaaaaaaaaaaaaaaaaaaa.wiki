@@ -2,3 +2,4 @@
 <input/>
 <ul><li>umar</li><li>umar</li><li>umar</li></ul>
 <BR SIZE="&{alert('XSS')}">
+<BGSOUND SRC="javascript:alert('XSS');">
